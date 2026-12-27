@@ -1,5 +1,5 @@
 ## Casino Game(on-chain, off-chain) Developer
-<a href="mailto:catlovedev@gmail.com" title="Email">
+<a href="mailto:landitshark127@gmail.com" title="Email">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <!-- <a href="https://mywebsite.com" title="Website" target="_blank">
@@ -11,7 +11,7 @@
 <a href="https://twitter.com/CasinoCutup" title="Twitter: https://twitter.com/CasinoCutup" target="_blank">
   <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
 </a>
-<a href="https://t.me/CasinoCutup" title="Telegram" target="_blank">
+<a href="https://t.me/cutupcasino" title="Telegram" target="_blank">
   <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
 
